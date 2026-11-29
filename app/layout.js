@@ -1,4 +1,4 @@
-export const metadata = { title: "synth", description: "AI media generator" };
+export const metadata = { title: "DreamForge", description: "AI media generator — turn a prompt into text, images, and audio" };
 
 export default function RootLayout({ children }) {
   return (
