@@ -19,7 +19,10 @@ export default function Home() {
   }, []);
 
   async function signIn() {
-    const { error } = await supabase.auth.signInWithOtp({ email });
+    const { error } = await supabase.auth.signInWithOtp({
+      email,
+      options: { emailRedirectTo: "https://synth-platform-two.vercel.app/" },
+    });
     if (!error) setSent(true);
   }
 
